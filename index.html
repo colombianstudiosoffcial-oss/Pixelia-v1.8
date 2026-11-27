@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071326"><meta name="description" content="Pixelia Gaming Hub - juegos de la comunidad">
+<title>Pixelia Gaming Hub</title><link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.json">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#" data-page="home"><span class="brand-icon">✦</span><span>PIXELIA<small>GAMING HUB</small></span></a>
+<nav id="nav"><button data-page="home">Inicio</button><button data-page="catalog">Juegos</button><button data-page="submit">Publicar</button><button data-page="profile">Perfil</button><button id="adminNav" data-page="admin" hidden>Panel Supremo</button></nav>
+<div id="accountArea"><button class="primary" id="authOpen">Entrar</button></div></header>
+<main><section id="hero" class="hero"><div><p class="eyebrow">COLOMBIAN STUDIOS</p><h1>Tu próximo juego<br><span>está aquí.</span></h1><p>Descubre, juega y publica experiencias creadas por la comunidad.</p><button class="primary" data-page="catalog">Explorar juegos</button></div><div class="hero-mark">PIX<br>ELIA</div></section><section id="app" aria-live="polite"></section></main>
+<footer>Pixelia Gaming Hub · Colombian Studios</footer>
+<dialog id="authDialog"><form id="authForm"><h2 id="authHeading">Iniciar sesión</h2><label>Correo<input id="authEmail" type="email" autocomplete="email" required></label><label>Contraseña<input id="authPassword" type="password" minlength="6" autocomplete="current-password" required></label><button class="primary block" type="submit" id="authSubmit">Iniciar sesión</button><p id="authSwitchText">¿No tienes cuenta? <button type="button" class="link" id="authSwitch">Crear cuenta</button></p><button type="button" class="quiet block" id="authClose">Cerrar</button><p id="authMessage" class="notice"></p></form></dialog>
+<dialog id="gameDialog" class="game-dialog"><div class="dialog-head"><h2 id="gameHeading">Juego</h2><div><button id="fullscreenGame">Pantalla completa</button><button id="gameClose">Cerrar</button></div></div><iframe id="gameFrame" title="Juego" allow="fullscreen; autoplay" referrerpolicy="no-referrer"></iframe></dialog>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script>
+</body></html>
